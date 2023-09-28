@@ -8,11 +8,11 @@ Welcome to the Property_Paradise-soen341projectF2023 wiki!
 •Prepare the team and environment for future sprints.
 
 ## Timelines
-Week 1:
+### Week 1:
 •Project kick-off meeting with team members.
 •Assign roles and responsibilities.
 
-Week 2:
+### Week 2:
 •Create a project charter outlining project objectives and scope.
 •Gather initial high-level requirements document.
 •Define the overall project timeline.
@@ -21,12 +21,12 @@ Week 2:
 •Clear communication with all project stakeholders to ensure their participation in the kick-off meeting.
 •Availability of key team members for role assignments and commitment to the project's goals.
 ________________________________________
-Risks and Considerations (Sprint 1):
+### Risks and Considerations (Sprint 1):
 •Potential delays due to different schedules.
 •Ensure all team members are aligned with project goals and timelines.
 •Identify and mitigate any scope creep during the kick-off meeting.
 ________________________________________
-Sprint Review and Retrospective (End of Sprint 1):
+### Sprint Review and Retrospective (End of Sprint 1):
 •Review the achievement of objectives.
 •Conduct a retrospective to identify what went well and areas for improvement.
 •Prepare for Sprint 2 planning.
