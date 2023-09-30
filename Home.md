@@ -32,3 +32,21 @@ ________________________________________
 * Prepare for Sprint 2 planning.
 
 This comprehensive sprint plan for Sprint 1 help establish a strong foundation and user-focused approach for our real estate project.
+
+### Sprint 2: Planning and Design
+
+## Objectives:
+
+* Architectural Design
+* Develop conceptual plans and blueprints.
+* Ensure the project aligns with sustainability goals.
+* Detailed Project Planning
+* Develop a comprehensive project plan with timelines and milestones.
+* Define roles and responsibilities for the project team.
+
+## Dependencies:
+
+* Completion of Sprint 1 tasks.
+
+Sprint 2 provides a structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
+
