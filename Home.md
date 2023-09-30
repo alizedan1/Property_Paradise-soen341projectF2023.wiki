@@ -38,8 +38,8 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 ## Objectives:
 
 * Architectural Design
-* Develop conceptual plans and blueprints.
-* Ensure the project aligns with sustainability goals.
+* Front-end & Back-end Development
+* Ensure the project aligns with sustainability goals
 * Detailed Project Planning
 * Develop a comprehensive project plan with timelines and milestones.
 * Define roles and responsibilities for the project team.
