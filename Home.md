@@ -47,6 +47,9 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 ## Dependencies:
 
 * Completion of Sprint 1 tasks.
+* UI design mockups for front-end development.
+* Back-end development progress for integration.
+* User feedback from beta testing.
 
 Sprint 2 provides a structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
 
