@@ -35,15 +35,6 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 
 # Sprint 2: Planning and Design
 
-## Timelines
-### Week 3:
-* Review and refine UI design based on initial feedback.
-* Ensure consistency in the design across all pages.
-
-### Week 4:
-* Continue back-end & front-end development for complex features.
-* Implement property search and filtering functionalities.
-
 ## Objectives:
 
 * Architectural Design
@@ -52,6 +43,15 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 * Detailed Project Planning
 * Develop a comprehensive project plan with timelines and milestones.
 * Define roles and responsibilities for the project team.
+
+## Timelines
+### Week 3:
+* Review and refine UI design based on initial feedback.
+* Ensure consistency in the design across all pages.
+
+### Week 4:
+* Continue back-end & front-end development for complex features.
+* Implement property search and filtering functionalities.
 
 ## Dependencies:
 
