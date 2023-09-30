@@ -60,5 +60,5 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 * Back-end development progress for integration.
 * User feedback from beta testing.
 
-Sprint 2 provides a structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
+Sprint 2 provides an even more structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
 
