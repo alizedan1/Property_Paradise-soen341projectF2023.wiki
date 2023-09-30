@@ -33,7 +33,7 @@ ________________________________________
 
 This comprehensive sprint plan for Sprint 1 help establish a strong foundation and user-focused approach for our real estate project.
 
-### Sprint 2: Planning and Design
+# Sprint 2: Planning and Design
 
 ## Objectives:
 
