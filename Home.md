@@ -34,6 +34,8 @@ ________________________________________
 
 **This comprehensive sprint plan for Sprint 1 help establish a strong foundation and user-focused approach for our real estate project.**
 
+
+
 # Sprint 2: Planning and Design
 
 ## Objectives:
@@ -62,6 +64,8 @@ ________________________________________
 * User feedback from beta testing.
 
 **Sprint 2 provides an even more structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.**
+
+
 
 # Sprint 3: Broker and Buyer Features Implementation
 
