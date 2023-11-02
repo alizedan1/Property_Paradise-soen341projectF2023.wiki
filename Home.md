@@ -1,4 +1,4 @@
-Welcome to the Property_Paradise-soen341projectF2023 wiki!
+Welcome to the Property Paradise (SOEN341 project - F2023) wiki!
 
 # Sprint 1: Project Kick-off and Initial Setup (Week 1-2)
 
@@ -62,3 +62,44 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 
 Sprint 2 provides an even more structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
 
+# Sprint 3: Broker and Buyer Features Implementation
+
+## Objectives:
+*Implement core features for brokers and buyers.
+*Improve the usability and functionality of the platform.
+*Begin integrating property listings and user profiles.
+
+## Timelines:
+
+### Week 5:
+*Initiate the development of broker registration and login functionality.
+*Start working on the buyer registration and login features.
+*Begin the implementation of user profiles for brokers and buyers.
+
+### Week 6:
+*Continue broker registration and login development, including password recovery and security measures.
+*Progress on buyer registration and login, integrating with social media logins and password reset functionality.
+*Enhance user profile functionalities, allowing users to add personal information and property preferences.
+
+### Week 7:
+*Implement broker dashboard features, enabling them to list properties, manage listings, and communicate with buyers.
+*Develop buyer dashboard functionalities for property searches, saving favorites, and contacting brokers.
+*Integrate property listing functionality, allowing brokers to create detailed listings with property information and images.
+
+## Dependencies:
+
+*Successful completion of Sprint 2 tasks, ensuring the architectural and UI design are ready for implementation.
+*Availability of backend APIs for user registration and login.
+*Database infrastructure for storing user profiles and property listings.
+*Clear communication with beta testers to gather feedback and iterate on features.
+*Ongoing collaboration with UI/UX designers to ensure the user interface aligns with design mockups.
+
+Risks and Considerations (Sprint 3):
+Technical challenges in integrating user registration and login systems.
+Ensuring the security of user data and transactions.
+Keeping the project aligned with sustainability goals while implementing new features.
+Sprint Review and Retrospective (End of Sprint 3):
+Evaluate the progress of broker and buyer features implementation.
+Collect feedback from beta testers and team members.
+Identify areas for improvement and plan for Sprint 4, focusing on property management and transactions.
+Sprint 3 will be a critical phase for your real estate project, as it involves implementing key features for both brokers and buyers, improving the platform's usability, and bringing property listings and user profiles into the system. As you proceed, make sure to address any technical challenges and maintain a strong focus on user security and sustainability.
