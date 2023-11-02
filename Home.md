@@ -72,27 +72,27 @@ Sprint 2 provides an even more structured approach to launching our real estate 
 ## Timelines:
 
 ### Week 5:
-*Initiate the development of broker registration and login functionality.
-*Start working on the buyer registration and login features.
-*Begin the implementation of user profiles for brokers and buyers.
+* Initiate the development of broker registration and login functionality.
+* Start working on the buyer registration and login features.
+* Begin the implementation of user profiles for brokers and buyers.
 
 ### Week 6:
-*Continue broker registration and login development, including password recovery and security measures.
-*Progress on buyer registration and login, integrating with social media logins and password reset functionality.
-*Enhance user profile functionalities, allowing users to add personal information and property preferences.
+* Continue broker registration and login development, including password recovery and security measures.
+* Progress on buyer registration and login, integrating with social media logins and password reset functionality.
+* Enhance user profile functionalities, allowing users to add personal information and property preferences.
 
 ### Week 7:
-*Implement broker dashboard features, enabling them to list properties, manage listings, and communicate with buyers.
-*Develop buyer dashboard functionalities for property searches, saving favorites, and contacting brokers.
-*Integrate property listing functionality, allowing brokers to create detailed listings with property information and images.
+* Implement broker dashboard features, enabling them to list properties, manage listings, and communicate with buyers.
+* Develop buyer dashboard functionalities for property searches, saving favorites, and contacting brokers.
+* Integrate property listing functionality, allowing brokers to create detailed listings with property information and images.
 
 ## Dependencies:
 
-*Successful completion of Sprint 2 tasks, ensuring the architectural and UI design are ready for implementation.
-*Availability of backend APIs for user registration and login.
-*Database infrastructure for storing user profiles and property listings.
-*Clear communication with beta testers to gather feedback and iterate on features.
-*Ongoing collaboration with UI/UX designers to ensure the user interface aligns with design mockups.
+* Successful completion of Sprint 2 tasks, ensuring the architectural and UI design are ready for implementation.
+* Availability of backend APIs for user registration and login.
+* Database infrastructure for storing user profiles and property listings.
+* Clear communication with beta testers to gather feedback and iterate on features.
+* Ongoing collaboration with UI/UX designers to ensure the user interface aligns with design mockups.
 
 Risks and Considerations (Sprint 3):
 Technical challenges in integrating user registration and login systems.
