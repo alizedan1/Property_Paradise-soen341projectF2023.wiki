@@ -65,9 +65,9 @@ Sprint 2 provides an even more structured approach to launching our real estate 
 # Sprint 3: Broker and Buyer Features Implementation
 
 ## Objectives:
-*Implement core features for brokers and buyers.
-*Improve the usability and functionality of the platform.
-*Begin integrating property listings and user profiles.
+* Implement core features for brokers and buyers.
+* Improve the usability and functionality of the platform.
+* Begin integrating property listings and user profiles.
 
 ## Timelines:
 
