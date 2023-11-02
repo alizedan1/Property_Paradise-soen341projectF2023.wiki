@@ -102,9 +102,9 @@ ________________________________________
 * Keeping the project aligned with sustainability goals while implementing new features.
 
 ### Sprint Review and Retrospective (End of Sprint 3):
-**Evaluate the progress of broker and buyer features implementation.**
-**Collect feedback from beta testers and team members.**
-**Identify areas for improvement and plan for Sprint 4, focusing on property management and transactions.**
+* Evaluate the progress of broker and buyer features implementation.
+* Collect feedback from beta testers and team members.
+* Identify areas for improvement and plan for Sprint 4, focusing on property management and transactions.
 ________________________________________
 
 **Sprint 3 is a critical phase for our real estate project, as it involves implementing key features for both brokers and buyers, improving the platform's usability, and bringing property listings and user profiles into the system. As we proceed, we're making sure to address any technical challenges and maintain a strong focus on user security and sustainability.**
