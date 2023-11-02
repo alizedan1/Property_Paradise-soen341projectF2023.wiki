@@ -25,13 +25,14 @@ ________________________________________
 * Potential delays due to different schedules.
 * Ensure all team members are aligned with project goals and timelines.
 * Identify and mitigate any scope creep during the kick-off meeting.
-________________________________________
+
 ### Sprint Review and Retrospective (End of Sprint 1):
 * Review the achievement of objectives.
 * Conduct a retrospective to identify what went well and areas for improvement.
 * Prepare for Sprint 2 planning.
+________________________________________
 
-This comprehensive sprint plan for Sprint 1 help establish a strong foundation and user-focused approach for our real estate project.
+**This comprehensive sprint plan for Sprint 1 help establish a strong foundation and user-focused approach for our real estate project.**
 
 # Sprint 2: Planning and Design
 
@@ -60,7 +61,7 @@ This comprehensive sprint plan for Sprint 1 help establish a strong foundation a
 * Back-end development progress for integration.
 * User feedback from beta testing.
 
-Sprint 2 provides an even more structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.
+**Sprint 2 provides an even more structured approach to launching our real estate project. Ensuring close communication and collaboration among team members and throughout the process.**
 
 # Sprint 3: Broker and Buyer Features Implementation
 
@@ -94,12 +95,16 @@ Sprint 2 provides an even more structured approach to launching our real estate 
 * Clear communication with beta testers to gather feedback and iterate on features.
 * Ongoing collaboration with UI/UX designers to ensure the user interface aligns with design mockups.
 
-Risks and Considerations (Sprint 3):
-Technical challenges in integrating user registration and login systems.
-Ensuring the security of user data and transactions.
-Keeping the project aligned with sustainability goals while implementing new features.
-Sprint Review and Retrospective (End of Sprint 3):
-Evaluate the progress of broker and buyer features implementation.
-Collect feedback from beta testers and team members.
-Identify areas for improvement and plan for Sprint 4, focusing on property management and transactions.
-Sprint 3 will be a critical phase for your real estate project, as it involves implementing key features for both brokers and buyers, improving the platform's usability, and bringing property listings and user profiles into the system. As you proceed, make sure to address any technical challenges and maintain a strong focus on user security and sustainability.
+________________________________________
+### Risks and Considerations (Sprint 3):
+* Technical challenges in integrating user registration and login systems.
+* Ensuring the security of user data and transactions.
+* Keeping the project aligned with sustainability goals while implementing new features.
+
+### Sprint Review and Retrospective (End of Sprint 3):
+**Evaluate the progress of broker and buyer features implementation.**
+**Collect feedback from beta testers and team members.**
+**Identify areas for improvement and plan for Sprint 4, focusing on property management and transactions.**
+________________________________________
+
+**Sprint 3 is a critical phase for our real estate project, as it involves implementing key features for both brokers and buyers, improving the platform's usability, and bringing property listings and user profiles into the system. As we proceed, we're making sure to address any technical challenges and maintain a strong focus on user security and sustainability.**
