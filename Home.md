@@ -114,29 +114,29 @@ ________________________________________
 **Sprint 3 is a critical phase for our real estate project, as it involves implementing key features for both brokers and buyers, improving the platform's usability, and bringing property listings and user profiles into the system. As we proceed, we're making sure to address any technical challenges and maintain a strong focus on user security and sustainability.**
 
 
-#Sprint 4: Property Management and Optimization
+# Sprint 4: Property Management and Optimization
 
-##Objectives:
+## Objectives:
 * Enhance property management functionalities for brokers.
 * Optimize the platform for better performance and user experience.
 * Implement additional features based on user feedback.
 * Ensure continued alignment with sustainability goals.
 
-##Timelines:
+## Timelines:
 
-###Week 8:
+### Week 8:
 * Refine broker dashboard features for efficient property management, including editing and removing listings.
 * Initiate the development of property analytics tools for brokers to track property performance and user interactions.
 
-###Week 9:
+### Week 9:
 * Improve the overall platform performance through code optimization and server enhancements.
 * Implement user feedback from previous sprints, focusing on enhancing existing features and addressing reported issues.
 
-###Week 10:
+### Week 10:
 * Introduce advanced property search functionalities, allowing buyers to filter listings based on specific criteria.
 * Enhance the user interface for a seamless and visually appealing experience.
 
-##Dependencies:
+## Dependencies:
 * Successful completion of Sprint 3 tasks, ensuring broker and buyer features are integrated and functional.
 * Availability of backend APIs for property management and analytics.
 * Collaboration with beta testers for ongoing feedback and testing.
